@@ -23,14 +23,33 @@
 > CS student at KU (class of '27), building AI-powered apps and learning something new every day. I love turning ideas into real products — from hackathon sprints to polished iOS apps.
 
 - 🏫 Studying **Computer Science** at the University of Kansas
+- 🤖 Built and deployed **Morning Assistant V1** — a self-hosted AI assistant running on a Raspberry Pi
 - 📱 Currently building **PIO** — an iOS app that generates outfit suggestions from your wardrobe
 - 🏆 Built **BetOnMe** at HackKU 2026 Won MLH Prize challenge
-- 🎯 Interested in **AI integrations**, **mobile development**, and **full-stack web**
+- 🌱 Exploring **AI agents**, **local LLMs**, and **tool-calling architectures**
+- 🎯 Interested in **AI engineering**,**Software engineering** **mobile development**, and **full-stack web development**
 - 📍 Based in Lawrence, KS
 
 ---
 
-## 🚀 Current Projects
+## 🚀 Featured Projects
+
+### 🤖 [Morning Assistant — V1.0](https://github.com/MasOsby/morning-assistant)
+> *Self-hosted AI-powered personal assistant*
+
+A locally hosted AI assistant running on a Raspberry Pi 5 that delivers automated daily briefings through Telegram. Uses Ollama and Qwen3 to intelligently prioritize tasks, generate productivity recommendations, and deliver technology headlines without relying on paid LLM APIs.
+
+- 🧠 Local LLM inference with structured JSON outputs
+- 🛡️ Response validation, error handling, and deterministic fallbacks
+- 🧪 26 automated tests covering core application functionality
+- ⚙️ Automated daily execution using Linux systemd services and timers
+- 📊 Modular architecture designed for future agentic tool calling
+
+`Python` `Ollama` `Qwen3` `Raspberry Pi` `Linux` `systemd` `Telegram API`
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MasOsby/morning-assistant)
+
+---
 
 ### 📱 PIO *(In Progress)*
 > *Your AI-powered personal stylist*
@@ -76,6 +95,16 @@ A self accountability app that used escrow base transaction used for placing a h
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+**AI & Infrastructure**
+
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![Systemd](https://img.shields.io/badge/systemd-333333?style=flat-square&logo=linux&logoColor=white)
 
 ---
 
